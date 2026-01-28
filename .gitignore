@@ -1,0 +1,17 @@
+@"
+# Node
+client/node_modules/
+client/dist/
+*.log
+
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding utf8 .gitignore
